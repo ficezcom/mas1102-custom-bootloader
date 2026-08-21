@@ -1,3 +1,5 @@
+!Help Needed for Flash Controller Driver!
+
 # MAS1102 Bare-Metal & Custom Bootloader Project
 
 This project provides a bare-metal development framework, a custom bootloader, and firmware patching scripts for the **Maxio MAS1102** SSD controller. It allows you to run custom code directly on the controller, interact via UART, and perform low-level RAM operations.
